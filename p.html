@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>A Little Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="p.css">
+</head>
+<body>
+  <div class="ambient-hearts" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">a little surprise <span>♡</span></a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle background music">♫ <span>Music off</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="eyebrow"><span class="sparkle">✦</span> made with lots of love <span class="sparkle">✦</span></div>
+      <p class="small-intro">For someone who makes life brighter</p>
+      <h1>Happy Birthday,<br><em id="friendNameHero">MAHI</em><span class="pink-dot">.</span></h1>
+      <p class="hero-copy">Today is all about celebrating you, the laughs, the memories, and all the little things that make you special.</p>
+      <button class="primary-btn" data-scroll="#birthday">Open your surprise <span>♡</span></button>
+      <div class="hero-note">a tiny corner of the internet, just for you</div>
+      <div class="hero-decoration decor-one">♡</div>
+      <div class="hero-decoration decor-two">✧</div>
+      <div class="hero-decoration decor-three">♡</div>
+    </section>
+
+    <section class="section birthday-section" id="birthday">
+      <div class="section-heading">
+        <p class="eyebrow">today is your day</p>
+        <h2>A whole day for <em>you</em></h2>
+        <p class="section-copy">A little reminder that you are loved more than words can say.</p>
+      </div>
+      <div class="wish-card">
+        <div class="wish-icon">✿</div>
+        <p class="wish-kicker">my wish for you</p>
+        <h3>May your year be filled with</h3>
+        <div class="wish-words">
+          <span>big smiles</span><span>good surprises</span><span>new adventures</span><span>happy moments</span>
+        </div>
+        <p class="wish-footer">and everything your heart has been hoping for.</p>
+      </div>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">little moments, big memories</p>
+        <h2>Our memory <em>lane</em></h2>
+        <p class="section-copy">Some moments deserve a place to stay forever. Add your favourite pictures below.</p>
+      </div>
+      <div class="memory-grid">
+        <figure class="memory-card tilt-left">
+          <div class="photo-frame"><img src="photo1.jpeg" alt="A favourite memory together" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="photo-placeholder">Add photo 1</span></div>
+          <figcaption>Little memories, endless laughter.♡</figcaption>
+        </figure>
+        <figure class="memory-card tilt-right">
+          <div class="photo-frame"><img src="photo4.jpeg" alt="A happy memory together" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="photo-placeholder">Add photo 2</span></div>
+          <figcaption>Grateful for every moment with you</figcaption>
+        </figure>
+        <figure class="memory-card tilt-left">
+          <div class="photo-frame"><img src="photo3.jpeg" alt="Another special memory" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="photo-placeholder">Add photo 3</span></div>
+          <figcaption>A day to remember ♡</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="letter-card">
+        <p class="eyebrow">one last thing</p>
+        <div class="letter-heart">♡</div>
+        <h2>A little letter<br><em>for you</em></h2>
+        <p id="letterText">Some people make life a little more beautiful just by being in it, and you're one of them. Thank you for all the laughter, crazy moments and memories we've shared. I hope you always keep smiling and chasing everything you've ever dreamed of. You deserve all the happiness in the world. Happy Birthday! ♡</p>
+        <p class="letter-signoff">With lots of love, <span id="senderName">Your GOLA</span> ♡</p>
+      </div>
+    </section>
+
+    <section class="final-section section">
+      <div class="final-stars">✧ &nbsp; ♡ &nbsp; ✧</div>
+      <h2>Here's to you<br>and a year full of <em>magic.</em></h2>
+      <p>Happy Birthday, <span id="friendNameFinal">MAHI</span>!</p>
+      <button class="text-btn" data-scroll="#home">Back to the beginning ↑</button>
+    </section>
+  </main>
+
+  <footer>made with love, just for you <span>♡</span></footer>
+  <audio id="backgroundMusic" loop></audio>
+  <script src="p.js"></script>
+</body>
+</html>
