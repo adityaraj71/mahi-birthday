@@ -32,7 +32,7 @@ setInterval(makeHeart, 1400);
 
 // Optional background music: put a file named music.mp3 beside index.html.
 const audio = document.getElementById("backgroundMusic");
-audio.src = "hello.mpeg";
+audio.src = "song.mpeg";
 const musicToggle = document.getElementById("musicToggle");
 let musicPlaying = false;
 musicToggle.addEventListener("click", async () => {
